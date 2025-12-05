@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rhea Jean Flores | Portfolio</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+
+<!-- Bootstrap 5 -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+:root {
+    --primary-color: #0d6efd;
+    --highlight-color: #00a8ff;
+    --dark-color: #1c1c1c;
+    --light-bg: #f8f9fa;
+    --font-heading: 'Poppins', sans-serif;
+    --font-body: 'Open Sans', sans-serif;
+}
+
+/* Body */
+body {
+    font-family: var(--font-body);
+    background-color: var(--light-bg);
+    margin: 0;
+    scroll-behavior: smooth;
+}
+
+/* Navbar */
+.navbar {
+    background: #fff !important;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.navbar-brand {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    color: var(--primary-color) !important;
+}
+
+.nav-link {
+    font-weight: 500;
+    margin-right: 15px;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--highlight-color) !important;
+}
+
+/* Navbar Toggler Fix */
+.navbar-toggler-icon {
+    filter: invert(40%);
+}
+
+/* Hero Section */
+.hero-section {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: #e3f2fd;
+    padding: 40px 20px;
+}
+
+.hero-section h1 {
+    font-family: var(--font-heading);
+    font-size: 2.8rem;
+    font-weight: 700;
+}
+
+.hero-section .highlight {
+    color: var(--primary-color);
+}
+
+/* Profile Image */
+.profile-img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid var(--primary-color);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    margin-bottom: 15px;
+}
+
+/* Sections */
+section {
+    display: none;
+    padding: 70px 20px;
+}
+
+section.active {
+    display: block;
+}
+
+h2 {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+/* Card Design */
+.project-card,
+.education-card,
+.contact-card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    transition: 0.3s ease;
+}
+
+.project-card:hover,
+.education-card:hover,
+.contact-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* Footer */
+footer {
+    background: var(--dark-color);
+    color: #fff;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hero-section h1 {
+        font-size: 2rem;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<header>
+<nav class="navbar navbar-expand-lg navbar-light py-3">
+    <div class="container">
+        <a class="navbar-brand" href="#">Rhea Jean Flores</a>
+
+        <!-- WORKING TOGGLER -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link active" data-section="home">Home</a></li>
+                <li class="nav-item"><a class="nav-link" data-section="about">About</a></li>
+                <li class="nav-item"><a class="nav-link" data-section="projects">Projects</a></li>
+                <li class="nav-item"><a class="nav-link" data-section="education">Education</a></li>
+                <li class="nav-item"><a class="nav-link" data-section="contact">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+</header>
+
+<main>
+
+<!-- HOME -->
+<section id="home" class="hero-section active">
+    <img src="profile.jpg" class="profile-img" alt="Profile">
+    <h1>Hi, I'm <span class="highlight">Rhea Jean Flores</span></h1>
+    <p>IT EDUCATOR</p>
+
+    <div>
+        <a class="btn btn-primary btn-lg me-2" data-section="projects">View Work</a>
+        <a href="resume.pdf" class="btn btn-outline-primary btn-lg me-2" target="_blank">Resume</a>
+        <a class="btn btn-outline-primary btn-lg" data-section="education">Education</a>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+    <div class="container text-center">
+        <h2>About Me</h2>
+        <p class="fs-5">
+            Hello! I’m <strong>Rhea Jean Flores</strong>, a passionate IT student focused on web development.
+            I enjoy creating clean, responsive, and user-friendly websites.
+        </p>
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+    <div class="container">
+        <h2>Projects</h2>
+
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="project-card">
+                    <img src="project1.jpg" class="w-100 rounded mb-3" alt="">
+                    <h5>Simple Portfolio</h5>
+                    <p>A clean HTML portfolio page showcasing personal info.</p>
+                    <a href="https://github.com/riagyn/portfolio.git" target="_blank" class="btn btn-primary btn-sm">View Code</a>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="project-card">
+                    <img src="project2.jpg" class="w-100 rounded mb-3" alt="">
+                    <h5>Portfolio</h5>
+                    <p>Responsive portfolio website using HTML & CSS.</p>
+                    <a href="https://github.com/riagyn/html-portfolio.git" target="_blank" class="btn btn-primary btn-sm">View Code</a>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="project-card">
+                    <img src="project3.jpg" class="w-100 rounded mb-3" alt="">
+                    <h5>DataHub Manager</h5>
+                    <p>Interface for managing data using HTML, CSS and JS.</p>
+                    <a href="https://github.com/riagyn/kuromi" target="_blank" class="btn btn-primary btn-sm">View Code</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+    <div class="container">
+        <h2>Education</h2>
+
+        <div class="row g-4 justify-content-center">
+            <div class="col-md-4">
+                <div class="education-card text-center">
+                    <h5>BS Information Technology</h5>
+                    <p>Universidad de Dagupan</p>
+                    <span>2022 - present</span>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="education-card text-center">
+                    <h5>High School Diploma</h5>
+                    <p>San Fabian National High School</p>
+                    <span>2016 - 2022</span>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="education-card text-center">
+                    <h5>Elementary</h5>
+                    <p>Aramal Elementary School</p>
+                    <span>2010 - 2016</span>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <div class="container">
+        <h2>Contact Me</h2>
+
+        <div class="row g-4 justify-content-center">
+
+            <div class="col-md-4">
+                <div class="contact-card text-center">
+                    <strong>Email</strong>
+                    <p><a href="mailto:floresrg.814.stud@cdd.edu.ph">floresrg.814.stud@cdd.edu.ph</a></p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="contact-card text-center">
+                    <strong>Phone</strong>
+                    <p><a href="tel:+639384393227">09384393227</a></p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="contact-card text-center">
+                    <strong>Facebook</strong>
+                    <p><a href="https://www.facebook.com/share/1Km1yR9iNt/" target="_blank">facebook.com/rheajean.flores.3</a></p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="contact-card text-center">
+                    <strong>GitHub</strong>
+                    <p><a href="https://github.com/riagyn" target="_blank">github.com/riagyn</a></p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+    © 2025 Rhea Jean Flores • All Rights Reserved
+</footer>
+
+<!-- JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+/* Section Switching Navigation */
+const links = document.querySelectorAll('.nav-link, .btn[data-section]');
+const sections = document.querySelectorAll('main section');
+
+links.forEach(link => {
+    link.addEventListener('click', e => {
+        e.preventDefault();
+        const target = link.getAttribute('data-section');
+
+        if (!target) return;
+
+        sections.forEach(sec => sec.classList.remove('active'));
+        document.getElementById(target).classList.add('active');
+
+        links.forEach(l => l.classList.remove('active'));
+        link.classList.add('active');
+
+        window.scrollTo(0, 0);
+    });
+});
+</script>
+
+</body>
+</html>
