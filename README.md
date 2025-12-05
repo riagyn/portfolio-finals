@@ -1,19 +1,28 @@
-# Rhea Jean Flores — Portfolio
+✨ Features
 
-A responsive personal portfolio built with HTML, CSS, and minimal JavaScript.
+Easy section navigation
+Hero section with my photo
+Responsive layout
+Project cards with images and GitHub links
+Education and contact details
+Clean and simple design
 
-## Live
-https://yourusername.github.io/portfolio
+🛠 Technologies Used
 
-## Tech
-- HTML5
-- CSS (mobile-first responsive)
-- JavaScript (nav toggle)
+HTML
+CSS + Bootstrap 5
+JavaScript
+Font Awesome
+Google Fonts
 
-## How to run locally
-1. Clone repo:
-   `git clone https://github.com/yourusername/portfolio.git`
-2. Open `index.html` in your browser.
+▶️ How to Run
 
-## License
-MIT
+Clone the repo:
+
+git clone https://github.com/riagyn/portfolio.git
+Open the folder
+Open index.html in any browser
+
+📬 Contact
+Email: floresrg.814.stud@cdd.edu.ph
+GitHub: https://github.com/riagyn
